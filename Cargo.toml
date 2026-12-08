@@ -6,5 +6,5 @@ license = "GPL-3.0-or-later"
 description = "SigmaOS gnu-xz component - system_utilities"
 
 [lib]
-name = "gnu_xz"
+name = "sigmaos_xz"
 path = "src/lib.rs"

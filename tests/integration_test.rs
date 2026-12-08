@@ -1,10 +1,8 @@
 // Integration test for SigmaOS-gnu-xz
-// Verifies the crate builds and links as a dependency.
-#![allow(unused_imports)]
-
-use gnu_xz as _;
+use sigmaos_xz::*;
 
 #[test]
 fn crate_links_and_runs() {
-    assert_eq!(2 + 2, 4);
+    assert_eq!(mode_from_argv0("xz"), Mode::Compress);
+    assert!(find_backend().is_some());
 }
