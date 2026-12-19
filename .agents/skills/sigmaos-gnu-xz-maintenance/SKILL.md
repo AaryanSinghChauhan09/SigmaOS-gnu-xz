@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gnu-xz-maintenance
-description: Maintain SigmaOS-gnu-xz (system): GNU XZ
+description: "Maintain SigmaOS-gnu-xz (system): GNU XZ"
 ---
 
 # SigmaOS-gnu-xz Maintenance & Parity Skill
