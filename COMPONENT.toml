@@ -7,7 +7,7 @@ description = "XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-gnu-xz"]
 depends_on = []
 
 [maturity]
