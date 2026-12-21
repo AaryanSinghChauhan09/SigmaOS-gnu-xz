@@ -1,6 +1,6 @@
 # SigmaOS-gnu-xz
 
-- **Description:** GNU XZ
+- **Description:** XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~179 non-empty LOC
 - **Tests:** `tests/` present
