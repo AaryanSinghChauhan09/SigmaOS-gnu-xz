@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** GNU XZ
+- **Description:** XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-gnu-xz` · Version `0.1.0` · Kind `system_utilities` · Category `System Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
