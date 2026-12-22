@@ -3,7 +3,7 @@ name = "SigmaOS-gnu-xz"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS gnu-xz component - system_utilities"
+description = "XZ Utils compatible multicall (xz/unxz/xzcat/lzma) over system xz backend"
 
 [lib]
 name = "sigmaos_xz"
