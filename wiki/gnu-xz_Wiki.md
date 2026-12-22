@@ -4,7 +4,7 @@ GNU XZ
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gnu-xz`
 - **Maturity:** Implemented
 - **Language:** rust
 
