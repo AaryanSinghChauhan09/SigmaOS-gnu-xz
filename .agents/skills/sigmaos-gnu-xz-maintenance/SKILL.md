@@ -20,7 +20,7 @@ Use this skill whenever modifying `SigmaOS-gnu-xz` code, tests, manifests, or do
 | **Language** | rust |
 | **License** | GPL-3.0-or-later |
 | **Tier** | Tier 2 |
-| **Provides** | "component" |
+| **Provides** | "sigmaos-gnu-xz" |
 | **Depends on** | None declared |
 
 ## 2. Current Status
